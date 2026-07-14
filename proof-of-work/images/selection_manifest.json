@@ -1,0 +1,20 @@
+{
+  "selection_method": "ranked by Shannon entropy + file size + brightness penalty; top 12 retained; user will finalize",
+  "count": 12,
+  "selected": [
+    "Screenshot_2026-01-31_221030.png",
+    "Screenshot_2026-01-31_221037.png",
+    "Screenshot_2026-01-31_221431.png",
+    "Screenshot_2026-01-31_221505.png",
+    "Screenshot_2026-03-09_124636.png",
+    "Screenshot_2026-03-09_124654.png",
+    "Screenshot_2026-03-09_124828.png",
+    "Screenshot_2026-03-09_124853.png",
+    "Screenshot_2026-03-16_114036.png",
+    "Screenshot_2026-03-16_114048.png",
+    "Screenshot_2026-03-16_114112.png",
+    "Screenshot_2026-03-16_120628.png"
+  ],
+  "source_dir": "/home/journeyofamagi/Desktop/Occupation/06_Portfolio_Website/source/assets/projects/proof-of-work",
+  "entropy_threshold": 1.947
+}

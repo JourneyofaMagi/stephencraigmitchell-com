@@ -1,0 +1,22 @@
+{
+  "name": "Stephen Craig Mitchell",
+  "short_name": "Stephen Mitchell",
+  "description": "Development Operations \u00b7 AI Systems \u00b7 Trust Operations \u00b7 VIP Operations \u00b7 Sales \u00b7 Care Coordination. Henderson, NV 89074 \u00b7 Remote. Available for full-time and consulting.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "minimal-ui",
+  "background_color": "#0A0A0F",
+  "theme_color": "#0A0A0F",
+  "icons": [
+    {
+      "src": "/assets/favicon-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/favicon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

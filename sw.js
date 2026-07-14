@@ -1,0 +1,3 @@
+self.addEventListener('install', e => { e.waitUntil(caches.open('scm-v2.4.1').then(c => c.addAll(['/','/style.css?v=2.4.1','/print.css?v=2.4.1','/manifest.json','/main.js?v=2.4.1','/assets/favicon.svg','/assets/favicon-32.png','/assets/favicon-180.png','/assets/favicon-512.png','/assets/og.png','/assets/sigil.svg']))); self.skipWaiting(); });
+self.addEventListener('fetch', e => { e.respondWith(caches.match(e.request).then(r => r || fetch(e.request))); });
+self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== 'scm-v2.4.1').map(k => caches.delete(k))))); self.clients.claim(); });
